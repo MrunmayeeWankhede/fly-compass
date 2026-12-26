@@ -1,7 +1,6 @@
 # Fly compass
 
-A circuit board design that remembers a direction the way a fruit fly's brain does. It is a
-design study: the board has been drawn, checked and simulated, but never built.
+A circuit board design that remembers a direction the way a fruit fly's brain does. 
 
 ![The finished board in 3D](images/board-3d.png)
 
