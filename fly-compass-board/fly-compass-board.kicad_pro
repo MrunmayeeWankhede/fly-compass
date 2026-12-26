@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "filename": "fly-compass-board.kicad_pro",
+    "version": 3
+  },
+  "sheets": [
+    [
+      "b6250d06-655c-5058-ad5c-96ca4ceab71f",
+      "Root"
+    ],
+    [
+      "44cb838c-92a5-5b84-b1bb-8aa9a00377f6",
+      "Neuron 1"
+    ],
+    [
+      "ecdb033c-3b5e-5618-8f9c-b689e2a59766",
+      "Neuron 2"
+    ],
+    [
+      "e4db0968-9e13-5c4d-9866-4c9b46853dcd",
+      "Neuron 3"
+    ],
+    [
+      "a6e2bc73-f9f0-5d39-89b4-e055ccf148dd",
+      "Neuron 4"
+    ],
+    [
+      "e175fedc-c799-541b-afde-faacc4f851ca",
+      "Neuron 5"
+    ],
+    [
+      "46f8fe9f-a97d-5b22-be4b-cd5f1655b281",
+      "Neuron 6"
+    ],
+    [
+      "0c887af0-52b6-5112-9754-e496d3706eff",
+      "Neuron 7"
+    ],
+    [
+      "5f4c1cfd-01df-50ed-ac33-e52b698ae75c",
+      "Neuron 8"
+    ]
+  ]
+}

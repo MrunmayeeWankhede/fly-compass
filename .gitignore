@@ -1,0 +1,15 @@
+# Video, kept out of the repository
+*.mp4
+
+# macOS
+.DS_Store
+
+# KiCad: lock files, personal window settings, backups, local history
+*.lck
+*.kicad_prl
+*-backups/
+.history/
+fp-info-cache
+
+# Python
+__pycache__/
